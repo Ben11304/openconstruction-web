@@ -1,1 +1,1 @@
-window.OC_WEB_CONFIG = {"backendOrigin":"https://alternative-talked-payment-varies.trycloudflare.com","basePath":"/openconstruction-web/"};
+window.OC_WEB_CONFIG = {"backendOrigin":"https://chain-translated-green-happy.trycloudflare.com","basePath":"/openconstruction-web/"};
